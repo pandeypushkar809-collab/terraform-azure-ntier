@@ -1,0 +1,31 @@
+# Terraform
+# Ignore the .terraform directory, where modules and plugins are stored
+.terraform/
+
+# Ignore terraform state files and backups
+*.tfstate
+*.tfstate.*.backup
+
+# Ignore tfvars files that might contain secrets or environment-specific data
+*.tfvars
+*.tfvars.json
+
+# Ignore override files, which are used for temporary local changes
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Optional: Ignore crash log files
+crash.log
+
+# Optional: Ignore graph output files
+*.png
+*.svg
+
+# Optional: Ignore saved plan files (e.g., terraform plan -out=tfplan)
+*tfplan*

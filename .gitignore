@@ -29,3 +29,7 @@ crash.log
 
 # Optional: Ignore saved plan files (e.g., terraform plan -out=tfplan)
 *tfplan*
+
+.terraform/
+*.tfstate
+*.tfstate.*
